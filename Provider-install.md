@@ -1,4 +1,4 @@
-Pulumi requires authentication credentials to manage and provision Bare Metal Cloud resources. Go to the [Authentication](https://github.com/phoenixnap/pulumi-pnap/wiki/Authentication) wiki page to learn how to set up these credentials.
+Pulumi requires authentication credentials to manage and provision Bare Metal Cloud resources. Go to the [Authentication](https://github.com/phoenixnap/pulumi-pnap/wiki/Authentication) wiki page to learn how to set up your credentials.
 
 ## Install Pulumi
 
